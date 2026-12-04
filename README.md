@@ -1,73 +1,59 @@
-<div align="left">
+# Hola, soy Iker
 
-# Hola, soy Iker 👋
+Soy desarrollador de software fullstack. He trabajado en aplicaciones web, móviles y backend. Me gusta aprender nuevas tecnologías y seguir mejorando mis habilidades de desarrollo.
 
-**Ingeniero en Desarrollo de Software · Desarrollador Fullstack**  
-Co-fundador en **[Core-X](https://www.core-x.lat)** · Torreón, México
+## Tecnologías
 
-Diseño y construyo aplicaciones web, móviles y sistemas backend listos para producción. Combino el desarrollo de software con mi formación en **Contabilidad Pública** para crear sistemas empresariales, administrativos y herramientas a la medida que resuelven problemas reales de negocio.
+**Lenguajes**
 
-[![Core-X](https://img.shields.io/badge/Core--X-core--x.lat-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://www.core-x.lat)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square)](https://www.linkedin.com/in/TU-USUARIO)
-[![Email](https://img.shields.io/badge/Email-Contactar-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
-![Seguidores](https://img.shields.io/github/followers/IKER1208?style=flat-square&logo=github&label=Seguidores&color=2F81F7)
-![Stars](https://img.shields.io/github/stars/IKER1208?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=181717)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
 
-</div>
+**Frameworks y librerías**
 
----
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-444444?style=flat&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
-### Qué hago
+**Bases de datos**
 
-| Área | Enfoque |
-| :--- | :--- |
-| **Desarrollo Fullstack** | Interfaces modernas en React, Angular y Next.js conectadas a APIs robustas con Node.js, NestJS, Laravel o Django. |
-| **Desarrollo Móvil** | Aplicaciones nativas y multiplataforma con Swift, Kotlin, React Native y Flutter. |
-| **Sistemas Empresariales** | CRMs, sistemas de gestión (DMS/ERP), automatización administrativa y herramientas contables-fiscales. |
-| **Infraestructura & DevOps** | Servidores Linux en la nube, contenedores Docker, proxies inversos con Nginx, VPNs y seguridad con Cloudflare. |
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 
----
+**Herramientas y DevOps**
 
-### Stack Tecnológico
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
-| Categoría | Tecnologías |
-| :--- | :--- |
-| **Lenguajes** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,php,java,cs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,php,java,cs&theme=light" /><img height="32" alt="TypeScript, JavaScript, Python, PHP, Java, C#" src="https://skillicons.dev/icons?i=ts,js,py,php,java,cs&theme=dark" /></picture><br><sub>TypeScript · JavaScript · Python · PHP · Java · C#</sub> |
-| **Frontend & UI** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,vue,tailwind,figma&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,vue,tailwind,figma&theme=light" /><img height="32" alt="React, Next.js, Angular, Vue.js, Tailwind CSS, Figma" src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,tailwind,figma&theme=dark" /></picture><br><sub>React · Next.js · Angular · Vue.js · Tailwind CSS · Figma</sub> |
-| **Backend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django,spring&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django,spring&theme=light" /><img height="32" alt="Node.js, Express, NestJS, Laravel, Django, Spring Boot" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django,spring&theme=dark" /></picture><br><sub>Node.js · Express · NestJS · Laravel · Django · Spring Boot</sub> |
-| **Móvil** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,flutter,kotlin,swift&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,flutter,kotlin,swift&theme=light" /><img height="32" alt="React Native, Flutter, Kotlin, Swift" src="https://skillicons.dev/icons?i=react,flutter,kotlin,swift&theme=dark" /></picture><br><sub>React Native · Flutter · Kotlin · Swift</sub> |
-| **Bases de datos** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase&theme=light" /><img height="32" alt="PostgreSQL, MySQL, MongoDB, SQLite, Firebase" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase&theme=dark" /></picture><br><sub>PostgreSQL · MySQL · MongoDB · SQLite · Firebase · Drizzle ORM</sub> |
-| **DevOps & Cloud** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,cloudflare,aws,azure,git,github&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,cloudflare,aws,azure,git,github&theme=light" /><img height="32" alt="Docker, Kubernetes, Linux, Nginx, Cloudflare, AWS, Azure, Git, GitHub" src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,cloudflare,aws,azure,git,github&theme=dark" /></picture><br><sub>Docker · Kubernetes · Linux · Nginx · Cloudflare · AWS · Azure · DigitalOcean · Git</sub> |
+**Desarrollo móvil**
 
----
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
 
-### Proyectos Destacados
+## Proyectos
 
-| Proyecto | Descripción | Stack | Estado |
-| :--- | :--- | :--- | :---: |
-| **[Core-X](https://www.core-x.lat)** | Plataforma y estudio de desarrollo de software a medida (web, móvil y CRM). | `Web` · `Fullstack` | Producción |
-| **DMS Automotriz** | Sistema interno de gestión de concesionario para control operativo e inventarios. | `Fullstack` · `SQL` | Privado |
-| **[Integradora](https://github.com/IKER1208/Integradora)** | Aplicación web fullstack con arquitectura cliente-servidor y base de datos NoSQL. | `React` · `Node.js` · `MongoDB` | Público |
-| **[Parking](https://github.com/IKER1208/Parking)** | Sistema para la administración, control de accesos y registro de estacionamiento. | `Python` · `Django` · `PostgreSQL` | Público |
-| **Suite Contable & Docs** | Herramientas propias para automatización contable, cálculos fiscales y formateo APA 7. | `TypeScript` · `Web` | En desarrollo |
+**[Integradora](https://github.com/IKER1208/Integradora)**  
+React · Node.js · MongoDB
 
----
-
-### Formación
-
-- **Ingeniería en Desarrollo de Software** — Universidad Tecnológica de Torreón
-- **Licenciatura en Contabilidad Pública** — En curso
-
----
-
-### Actividad en GitHub
-
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=IKER1208&theme=transparent&hide_border=true&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&sideLabels=7D8590&dates=7D8590&currStreakNum=7D8590&sideNums=7D8590&locale=es" alt="Racha de contribuciones de Iker en GitHub" />
-</div>
-
----
-
-<div align="center">
-  <sub>¿Tienes un proyecto o idea de software en mente? Escríbeme o visita <a href="https://www.core-x.lat">core-x.lat</a>.</sub>
-</div>
+**[Parking](https://github.com/IKER1208/Parking)**  
+Python · Django · PostgreSQL
